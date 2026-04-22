@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Navigation Graph — карта экранов приложения.
+    Аналог NavigationStack / TabView в SwiftUI.
+
+    startDestination — первый экран при запуске.
+    Если будет несколько экранов — здесь добавляем action для перехода между ними.
+-->
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/todoListFragment">
+
+    <fragment
+        android:id="@+id/todoListFragment"
+        android:name="com.example.todo.todo.TodoListFragment"
+        android:label="Todo List" />
+
+</navigation>

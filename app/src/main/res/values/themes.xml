@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        AppCompatActivity требует тему на базе Theme.AppCompat (или MaterialComponents).
+        NoActionBar — убирает стандартный ActionBar сверху, т.к. мы управляем toolbar вручную.
+    -->
+    <style name="Theme.Todo" parent="Theme.AppCompat.Light.NoActionBar" />
+</resources>
